@@ -1,0 +1,2 @@
+checkpoint_epoch,validation_accuracy,test_loss,test_character_accuracy,test_viseme_accuracy,test_samples,number_of_classes
+48,85.95600676818951,1.027241711346382,87.27524204702628,87.55186721991701,723,40

@@ -1,0 +1,113 @@
+{
+  "type": "provisional_phonetic_groups",
+  "groups": {
+    "bilabial": [
+      "ب",
+      "پ",
+      "م"
+    ],
+    "labiodental": [
+      "ف"
+    ],
+    "dental": [
+      "ت",
+      "ث",
+      "د",
+      "ذ"
+    ],
+    "retroflex": [
+      "ٹ",
+      "ڈ",
+      "ڑ"
+    ],
+    "alveolar_sibilant": [
+      "س",
+      "ز",
+      "ص"
+    ],
+    "postalveolar": [
+      "ج",
+      "چ",
+      "ژ",
+      "ش"
+    ],
+    "velar_uvular": [
+      "خ",
+      "غ",
+      "ق",
+      "ک",
+      "گ"
+    ],
+    "nasal": [
+      "ن",
+      "ں"
+    ],
+    "liquid": [
+      "ر",
+      "ل"
+    ],
+    "pharyngeal": [
+      "ح",
+      "ع"
+    ],
+    "glottal_or_vowel": [
+      "ا",
+      "آ",
+      "ہ",
+      "ھ"
+    ],
+    "approximant_vowel": [
+      "و",
+      "ی",
+      "ے"
+    ],
+    "other_unverified": [
+      "۶",
+      "ض",
+      "ط",
+      "ظ"
+    ]
+  },
+  "character_to_group": {
+    "ب": "bilabial",
+    "پ": "bilabial",
+    "م": "bilabial",
+    "ف": "labiodental",
+    "ت": "dental",
+    "ث": "dental",
+    "د": "dental",
+    "ذ": "dental",
+    "ٹ": "retroflex",
+    "ڈ": "retroflex",
+    "ڑ": "retroflex",
+    "س": "alveolar_sibilant",
+    "ز": "alveolar_sibilant",
+    "ص": "alveolar_sibilant",
+    "ج": "postalveolar",
+    "چ": "postalveolar",
+    "ژ": "postalveolar",
+    "ش": "postalveolar",
+    "خ": "velar_uvular",
+    "غ": "velar_uvular",
+    "ق": "velar_uvular",
+    "ک": "velar_uvular",
+    "گ": "velar_uvular",
+    "ن": "nasal",
+    "ں": "nasal",
+    "ر": "liquid",
+    "ل": "liquid",
+    "ح": "pharyngeal",
+    "ع": "pharyngeal",
+    "ا": "glottal_or_vowel",
+    "آ": "glottal_or_vowel",
+    "ہ": "glottal_or_vowel",
+    "ھ": "glottal_or_vowel",
+    "و": "approximant_vowel",
+    "ی": "approximant_vowel",
+    "ے": "approximant_vowel",
+    "۶": "other_unverified",
+    "ض": "other_unverified",
+    "ط": "other_unverified",
+    "ظ": "other_unverified"
+  }
+}

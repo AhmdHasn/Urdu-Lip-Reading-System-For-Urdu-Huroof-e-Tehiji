@@ -1,0 +1,24 @@
+# Kaggle dataset and generated data
+Datasets/
+PREPROCESSED_GRAY_HE/
+
+# Other experimental model outputs
+MODEL_OUTPUTS/
+
+# Temporary files
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Uploaded test videos
+Interface/uploads/
+Interface/__pycache__/
+
+# Keep only the selected model
+models/*
+!models/urdu_lipreading_best.pth
+
+# External dlib landmark model
+shape_predictor_68_face_landmarks.dat

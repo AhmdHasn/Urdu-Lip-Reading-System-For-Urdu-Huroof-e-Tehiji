@@ -1,0 +1,2 @@
+checkpoint_epoch,validation_character_accuracy,validation_viseme_accuracy,test_viseme_accuracy,correct_predictions,incorrect_predictions,test_samples,number_of_viseme_classes
+48,85.95600676818951,88.66328257191202,87.55186721991701,633,90,723,13

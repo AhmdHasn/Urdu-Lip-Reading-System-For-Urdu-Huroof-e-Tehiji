@@ -1,0 +1,425 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="theme-color" content="#080d1b">
+    <meta name="description" content="AI-powered Urdu lip reading system for recognizing Urdu Huroof-e-Tehji from video.">
+
+    <title>Lip Reading System For Urdu Huroof-e-Tehji</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Noto+Nastaliq+Urdu:wght@400;500;600&display=swap"
+          rel="stylesheet">
+</head>
+
+<body>
+
+<div class="background-glow glow-one"></div>
+<div class="background-glow glow-two"></div>
+
+<div class="page-container">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+
+        <a href="#" class="brand">
+            <div class="brand-icon">ULR</div>
+
+            <div class="brand-text">
+                <strong>UrduLipReading</strong>
+                <span>INTELLIGENT RECOGNITION</span>
+            </div>
+        </a>
+
+        <div class="nav-status">
+            <span class="status-dot"></span>
+            AI SYSTEM
+        </div>
+
+    </nav>
+
+
+    <!-- HERO SECTION -->
+    <header class="hero">
+
+        <!-- <div class="hero-badge">
+            <span>✦</span>
+            ARTIFICIAL INTELLIGENCE PROJECT
+        </div> -->
+
+        <h1>
+            Lip Reading System For
+            <span class="gradient-text">Urdu Huroof-e-Tehji</span>
+        </h1>
+
+        <p class="hero-description">
+            An intelligent video-based system that recognizes Urdu
+            characters by analyzing lip movements without relying on audio.
+        </p>
+
+        <div class="hero-stats">
+
+            <div class="hero-stat">
+                <strong>40</strong>
+                <span>Urdu Classes</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="hero-stat">
+                <strong>13</strong>
+                <span>Viseme Groups</span>
+            </div>
+
+            <div class="stat-divider"></div>
+
+            <div class="hero-stat">
+                <strong>AI</strong>
+                <span>Deep Learning</span>
+            </div>
+
+        </div>
+
+    </header>
+
+
+    <!-- ABOUT PROJECT -->
+    <section class="about-section">
+
+        <div class="section-heading">
+            <span class="section-label">PROJECT OVERVIEW</span>
+            <h2>About The System</h2>
+        </div>
+
+        <div class="about-card">
+
+            <div class="about-icon">◈</div>
+
+            <div class="about-content">
+
+                <p class="about-description">
+                    This project develops a speaker-independent Urdu lip
+                    reading system that identifies Urdu Huroof-e-Tehji
+                    through visual analysis of mouth movements.
+                </p>
+
+                <p class="about-description">
+                    It processes uploaded videos using deep learning,
+                    predicts the most likely Urdu character, and provides
+                    its corresponding viseme group and confidence score.
+                </p>
+
+                <div class="system-tags">
+                    <span>Video-Based Recognition</span>
+                    <span>Speaker Independent</span>
+                    <span>Audio Independent</span>
+                    <span>Viseme-Aware Learning</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- MODEL ARCHITECTURE -->
+    <section class="architecture-section">
+
+        <div class="section-heading">
+            <span class="section-label">DEEP LEARNING FRAMEWORK</span>
+            <h2>Model Architecture</h2>
+
+            <p>
+                A combination of deep learning components for
+                spatial, temporal and viseme-aware feature learning.
+            </p>
+        </div>
+
+        <div class="architecture-grid">
+
+            <div class="architecture-card">
+                <div class="model-icon">▦</div>
+                <h3>3D CNN</h3>
+                <p>
+                    Extracts spatial and temporal visual features
+                    from video frames.
+                </p>
+                <span>Feature Extraction</span>
+            </div>
+
+            <div class="architecture-card">
+                <div class="model-icon">⇄</div>
+                <h3>BiLSTM</h3>
+                <p>
+                    Learns sequential information from lip movement
+                    in both temporal directions.
+                </p>
+                <span>Sequence Learning</span>
+            </div>
+
+            <div class="architecture-card">
+                <div class="model-icon">◎</div>
+                <h3>Temporal Attention</h3>
+                <p>
+                    Focuses on important temporal information
+                    across video frames.
+                </p>
+                <span>Attention Mechanism</span>
+            </div>
+
+            <div class="architecture-card">
+                <div class="model-icon">◉</div>
+                <h3>Viseme Classification</h3>
+                <p>
+                    Learns visual phonetic groups alongside
+                    Urdu character recognition.
+                </p>
+                <span>Auxiliary Learning</span>
+            </div>
+
+        </div>
+
+        <div class="architecture-flow">
+
+            <span>Video Frames</span>
+            <span class="flow-arrow">→</span>
+            <span>3D CNN</span>
+            <span class="flow-arrow">→</span>
+            <span>BiLSTM</span>
+            <span class="flow-arrow">→</span>
+            <span>Temporal Attention</span>
+            <span class="flow-arrow">→</span>
+            <span>Character + Viseme</span>
+
+        </div>
+
+    </section>
+
+
+    <!-- MAIN UPLOAD SECTION -->
+    <section class="upload-section">
+
+        <div class="section-heading">
+            <span class="section-label">AI RECOGNITION</span>
+            <h2>Analyze Your Video</h2>
+
+            <p>
+                Upload a video and let the AI recognize
+                the spoken Urdu character through lip movements.
+            </p>
+        </div>
+
+
+        <div class="workspace">
+
+            <div class="workspace-header">
+
+                <div>
+                    <h3>Video Input</h3>
+                    <p>Upload your video for analysis</p>
+                </div>
+
+                <div class="input-badge">
+                    <span class="status-dot"></span>
+                    READY
+                </div>
+
+            </div>
+
+
+            <div class="upload-area" id="uploadArea">
+
+                <input type="file"
+                       id="videoInput"
+                       accept=".mp4,.avi,.mov,.mkv,video/*"
+                       hidden>
+
+                <div class="upload-icon">
+                    <span>↑</span>
+                </div>
+
+                <h3>Drag & Drop Your Video</h3>
+
+                <p>or select a video from your device</p>
+
+                <button type="button" id="selectButton">
+                    <span>＋</span>
+                    Choose Video
+                </button>
+
+                <div class="upload-info">
+                    <span>MP4</span>
+                    <span>AVI</span>
+                    <span>MOV</span>
+                    <span>MKV</span>
+                    <span>MAX 100 MB</span>
+                </div>
+
+                <p id="fileName" class="file-name">
+                    No video selected
+                </p>
+
+            </div>
+
+
+            <!-- VIDEO PREVIEW -->
+            <div class="preview-container" id="previewContainer"
+                 style="display:none;">
+
+                <div class="preview-header">
+                    <h3>Video Preview</h3>
+                    <span>INPUT VIDEO</span>
+                </div>
+
+                <video id="videoPreview" controls></video>
+
+            </div>
+
+
+            <button id="predictButton" disabled>
+                <span>✦</span>
+                Analyze Video
+                <span class="button-arrow">→</span>
+            </button>
+
+
+            <!-- LOADING -->
+            <div id="loading" style="display:none;">
+
+                <div class="loading-animation">
+                    <div class="spinner"></div>
+                </div>
+
+                <h3>Analyzing Lip Movements</h3>
+
+                <p>
+                    Processing video frames and generating predictions...
+                </p>
+
+            </div>
+
+
+            <div id="errorMessage"></div>
+
+        </div>
+
+    </section>
+
+
+    <!-- RESULTS -->
+    <section id="resultSection" class="results-section"
+             style="display:none;">
+
+        <div class="section-heading">
+
+            <span class="section-label">ANALYSIS COMPLETE</span>
+
+            <h2>Recognition Results</h2>
+
+            <p>AI-generated predictions from the uploaded video.</p>
+
+        </div>
+
+
+        <!-- MAIN PREDICTION -->
+        <div class="prediction-card">
+
+            <div class="prediction-top">
+                <span>PRIMARY PREDICTION</span>
+                <span class="result-indicator">✓ RECOGNIZED</span>
+            </div>
+
+            <p class="prediction-label">Predicted Urdu Character</p>
+
+            <div id="prediction" class="urdu-character">--</div>
+
+            <div id="characterConfidence" class="main-confidence">
+                Confidence: --
+            </div>
+
+        </div>
+
+
+        <!-- RESULT METRICS -->
+        <div class="result-grid">
+
+            <div class="result-item">
+                <div class="metric-icon">◈</div>
+                <span class="metric-label">Viseme Group</span>
+                <h3 id="viseme">--</h3>
+                <small id="visemeConfidence">--</small>
+            </div>
+
+            <div class="result-item">
+                <div class="metric-icon">▦</div>
+                <span class="metric-label">Frames Processed</span>
+                <h3 id="framesProcessed">--</h3>
+                <small>Video Frames</small>
+            </div>
+
+            <div class="result-item">
+                <div class="metric-icon">⚡</div>
+                <span class="metric-label">Processing Device</span>
+                <h3 id="device">--</h3>
+                <small>Inference Hardware</small>
+            </div>
+
+        </div>
+
+
+        <!-- TOP 5 -->
+        <div class="top-predictions-card">
+
+            <div class="top-heading">
+                <div>
+                    <span class="section-label">ALTERNATIVE RESULTS</span>
+                    <h3>Top 5 Predictions</h3>
+                </div>
+
+                <span class="top-badge">AI OUTPUT</span>
+            </div>
+
+            <div id="top5"></div>
+
+        </div>
+
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-line"></div>
+
+        <div class="footer-content">
+
+            <div>
+                <strong>UrduLip AI</strong>
+                <p>Lip Reading System For Urdu Huroof-e-Tehji</p>
+            </div>
+
+            <div class="footer-right">
+                FINAL YEAR PROJECT<br>
+                <span>Deep Learning Based Recognition</span>
+            </div>
+
+        </div>
+
+    </footer>
+
+</div>
+
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

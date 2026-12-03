@@ -1,0 +1,12 @@
+{
+    "model": "3D-CNN + BiLSTM + Temporal Attention",
+    "checkpoint_epoch": 48,
+    "validation_character_accuracy": 85.95600676818951,
+    "validation_viseme_accuracy": 88.66328257191202,
+    "test_character_accuracy": 87.27524204702628,
+    "test_viseme_accuracy": 87.55186721991701,
+    "test_loss": 1.027241711346382,
+    "test_samples": 723,
+    "character_classes": 40,
+    "viseme_classes": 13
+}
